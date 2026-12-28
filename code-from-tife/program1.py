@@ -31,7 +31,7 @@ red_led = Pin(13, Pin.OUT)    # D7
 uart = UART(1, baudrate=9600, tx=5, rx=4)  # D1 TX, D2 RX for SIM800L
 
 # WhatsApp setup (CallMeBot API)
-phone_numbers = ["+1234567890", "+0987654321"]  # Replace with your numbers
+phone_numbers = ["+234XXXXXXXXXX", "+234XXXXXXXXXX"]  # Replace with your numbers
 api_key = "YOUR_CALLMEBOT_APIKEY"  # Replace with your CallMeBot API key
 whatsapp_url = "http://api.callmebot.com/whatsapp.php"
 
